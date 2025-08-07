@@ -91,7 +91,7 @@ ISC
 
 ## Author
 
-[Your Name]
+Amirreza Nouri
 
 ---
 
