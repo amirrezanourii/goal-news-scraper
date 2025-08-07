@@ -1,0 +1,18 @@
+{
+  "name": "goal-news-scraper",
+  "version": "1.0.0",
+  "main": "goal-news.js",
+  "scripts": {
+    "start": "node goal-news.js",
+    "test": "playwright test"
+  },
+  "keywords": ["scraper", "goal.com", "news", "playwright"],
+  "author": "",
+  "license": "ISC",
+  "description": "A web scraper for Goal.com news using Playwright",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "playwright": "^1.54.1"
+  }
+}
